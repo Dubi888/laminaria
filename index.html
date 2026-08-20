@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laminaria — Cuadernos, cuadros y talleres inspirados en el mar</title>
+<meta name="description" content="Laminaria: cuadernos y cuadros de diseño artesanal inspirados en el mar. Reserva talleres o encarga tu pieza a medida.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a href="#inicio" class="logo">Laminaria</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="navMenu">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#talleres">Talleres</a>
+      <a href="#tienda">Cuadernos y cuadros</a>
+      <a href="#reservar" class="nav-cta">Reservar</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg" aria-hidden="true">
+      <svg viewBox="0 0 1440 220" preserveAspectRatio="none" class="hero-wave">
+        <path d="M0,96 C240,160 480,32 720,64 C960,96 1200,192 1440,128 L1440,220 L0,220 Z"></path>
+      </svg>
+    </div>
+    <div class="container hero-inner">
+      <p class="eyebrow">Diseño artesanal · Inspirado en el mar</p>
+      <h1>Laminaria</h1>
+      <p class="hero-sub">Cuadernos y cuadros hechos a mano, y talleres para quienes también encuentran<br class="lb"> en el mar su forma de crear.</p>
+      <div class="hero-actions">
+        <a href="#reservar" class="btn btn-primary">Reservar un taller</a>
+        <a href="#tienda" class="btn btn-ghost">Ver cuadernos y cuadros</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section class="section" id="sobre-mi">
+    <div class="container about-grid">
+      <div class="about-art" aria-hidden="true">
+        <svg viewBox="0 0 320 320" class="about-illustration">
+          <circle cx="160" cy="160" r="150" class="ill-circle"></circle>
+          <path d="M40 200 C90 160 130 220 180 190 C220 165 250 210 290 180" class="ill-line"></path>
+          <path d="M50 230 C100 195 140 245 190 220 C230 198 260 235 280 215" class="ill-line ill-line-2"></path>
+          <circle cx="120" cy="120" r="5" class="ill-dot"></circle>
+          <circle cx="210" cy="100" r="3.5" class="ill-dot"></circle>
+          <circle cx="230" cy="150" r="4.5" class="ill-dot"></circle>
+        </svg>
+      </div>
+      <div class="about-text">
+        <p class="eyebrow">Sobre mí</p>
+        <h2>Diseñadora, amante del mar</h2>
+        <p>Soy la persona detrás de Laminaria. Cada cuaderno y cada cuadro nace de horas frente al agua: sus texturas, sus mareas y sus silencios. Trabajo materiales nobles y procesos artesanales para que cada pieza sea única, pensada para durar y para acompañar.</p>
+        <p>A través de los talleres comparto ese proceso: técnicas de encuadernación, acuarela e ilustración con una misma raíz, el mar como punto de partida.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C360,0 1080,80 1440,40 L1440,80 L0,80 Z"></path></svg>
+  </div>
+
+  <!-- TALLERES -->
+  <section class="section section-alt" id="talleres">
+    <div class="container">
+      <p class="eyebrow center">Talleres</p>
+      <h2 class="center">Aprende y crea en un espacio tranquilo</h2>
+      <p class="section-lead center">Grupos reducidos, materiales incluidos y todo el tiempo del mundo para experimentar.</p>
+
+      <div class="cards-grid" id="talleresGrid">
+        <article class="card">
+          <div class="card-media card-media--1" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>Encuadernación artesanal</h3>
+            <p class="card-meta">3 horas · Materiales incluidos · 45 €</p>
+            <p>Aprende a coser y encuadernar tu propio cuaderno de tapa dura, de principio a fin.</p>
+            <button class="btn btn-outline btn-reservar" data-taller="Encuadernación artesanal">Reservar plaza</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media card-media--2" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>Acuarela marina</h3>
+            <p class="card-meta">2,5 horas · Materiales incluidos · 38 €</p>
+            <p>Paletas de agua, sal y textura para pintar mareas, espumas y horizontes.</p>
+            <button class="btn btn-outline btn-reservar" data-taller="Acuarela marina">Reservar plaza</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media card-media--3" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>Ilustración botánica costera</h3>
+            <p class="card-meta">3 horas · Materiales incluidos · 42 €</p>
+            <p>Observación y dibujo de flora y fauna de costa, en tinta y color.</p>
+            <button class="btn btn-outline btn-reservar" data-taller="Ilustración botánica costera">Reservar plaza</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIENDA -->
+  <section class="section" id="tienda">
+    <div class="container">
+      <p class="eyebrow center">Tienda</p>
+      <h2 class="center">Cuadernos y cuadros</h2>
+      <p class="section-lead center">Piezas hechas a mano, en pequeñas series o por encargo a medida.</p>
+
+      <div class="cards-grid" id="tiendaGrid">
+        <article class="card">
+          <div class="card-media card-media--4" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>Cuaderno "Marea"</h3>
+            <p class="card-meta">A5 · Tapa dura cosida · 28 €</p>
+            <p>Papel de algodón y cubierta en tonos arena, con guarda ilustrada de olas.</p>
+            <button class="btn btn-outline btn-reservar" data-taller="Cuaderno Marea">Encargar</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media card-media--5" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>Cuadro "Bajamar"</h3>
+            <p class="card-meta">30×40 cm · Acuarela original · 120 €</p>
+            <p>Pieza única enmarcada, inspirada en la costa al amanecer.</p>
+            <button class="btn btn-outline btn-reservar" data-taller="Cuadro Bajamar">Encargar</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media card-media--6" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>Cuaderno "Laminaria"</h3>
+            <p class="card-meta">A6 · Tapa blanda · 16 €</p>
+            <p>Formato de bolsillo, ideal para apuntes rápidos junto al agua.</p>
+            <button class="btn btn-outline btn-reservar" data-taller="Cuaderno Laminaria">Encargar</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media card-media--7" aria-hidden="true"></div>
+          <div class="card-body">
+            <h3>Cuadro por encargo</h3>
+            <p class="card-meta">Medida y técnica a elegir · Desde 90 €</p>
+            <p>Cuéntame tu idea y creamos juntas una pieza única para tu espacio.</p>
+            <button class="btn btn-outline btn-reservar" data-taller="Cuadro por encargo">Encargar</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider divider-flip" aria-hidden="true">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C360,0 1080,80 1440,40 L1440,80 L0,80 Z"></path></svg>
+  </div>
+
+  <!-- RESERVAR / CONTACTO -->
+  <section class="section section-alt" id="reservar">
+    <div class="container form-grid">
+      <div class="form-intro">
+        <p class="eyebrow">Reservar</p>
+        <h2>Cuéntame qué necesitas</h2>
+        <p>Completa el formulario para reservar tu plaza en un taller o encargar un cuaderno o cuadro. Te responderé en menos de 48 horas para confirmar fecha y detalles.</p>
+        <ul class="contact-list">
+          <li><span>Email</span> hola@laminaria.studio</li>
+          <li><span>Instagram</span> @laminaria.studio</li>
+          <li><span>Zona</span> Talleres presenciales y envíos a toda la península</li>
+        </ul>
+      </div>
+
+      <form class="booking-form" id="bookingForm" novalidate>
+        <div class="form-row">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" required autocomplete="name">
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </div>
+
+        <div class="form-row">
+          <label for="tipo">¿Qué quieres reservar?</label>
+          <select id="tipo" name="tipo" required>
+            <option value="" disabled selected>Selecciona una opción</option>
+            <option value="Taller: Encuadernación artesanal">Taller — Encuadernación artesanal</option>
+            <option value="Taller: Acuarela marina">Taller — Acuarela marina</option>
+            <option value="Taller: Ilustración botánica costera">Taller — Ilustración botánica costera</option>
+            <option value="Cuaderno">Cuaderno</option>
+            <option value="Cuadro">Cuadro</option>
+            <option value="Otro">Otro / no lo sé aún</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="fecha">Fecha preferida (opcional)</label>
+          <input type="date" id="fecha" name="fecha">
+        </div>
+
+        <div class="form-row">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntame más sobre lo que buscas..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Enviar reserva</button>
+        <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a href="#inicio" class="logo logo-footer">Laminaria</a>
+    <nav class="footer-nav">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#talleres">Talleres</a>
+      <a href="#tienda">Tienda</a>
+      <a href="#reservar">Reservar</a>
+    </nav>
+    <div class="footer-social">
+      <a href="#" aria-label="Instagram de Laminaria">Instagram</a>
+      <a href="mailto:hola@laminaria.studio">hola@laminaria.studio</a>
+    </div>
+  </div>
+  <p class="footer-copy">© <span id="year"></span> Laminaria. Hecho a mano, con el mar de fondo.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
