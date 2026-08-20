@@ -41,11 +41,17 @@ document.querySelectorAll('.btn-reservar').forEach((btn) => {
   });
 });
 
-/* Booking form submission (front-end only demo) */
+/* Booking form submission via Formspree */
+// 1. Crea una cuenta en https://formspree.io y un formulario nuevo.
+// 2. Copia el endpoint que te dan (https://formspree.io/f/XXXXXXXX)
+//    y pégalo aquí abajo, reemplazando 'YOUR_FORM_ID'.
+const FORMSPREE_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID';
+
 const form = document.getElementById('bookingForm');
 const formNote = document.getElementById('formNote');
+const submitBtn = form.querySelector('button[type="submit"]');
 
-form.addEventListener('submit', (e) => {
+form.addEventListener('submit', async (e) => {
   e.preventDefault();
   formNote.classList.remove('error');
 
@@ -56,11 +62,35 @@ form.addEventListener('submit', (e) => {
     return;
   }
 
-  const data = new FormData(form);
-  console.log('Nueva reserva:', Object.fromEntries(data));
+  if (FORMSPREE_ENDPOINT.includes('YOUR_FORM_ID')) {
+    formNote.textContent = 'Formulario aún no conectado: falta configurar el endpoint de Formspree en js/script.js.';
+    formNote.classList.add('error');
+    return;
+  }
 
-  formNote.textContent = '¡Gracias! Tu solicitud se ha registrado. Te responderé en menos de 48 horas.';
-  form.reset();
+  submitBtn.disabled = true;
+  formNote.textContent = 'Enviando...';
+
+  try {
+    const response = await fetch(FORMSPREE_ENDPOINT, {
+      method: 'POST',
+      headers: { Accept: 'application/json' },
+      body: new FormData(form),
+    });
+
+    if (response.ok) {
+      formNote.textContent = '¡Gracias! Tu solicitud se ha registrado. Te responderé en menos de 48 horas.';
+      form.reset();
+    } else {
+      formNote.textContent = 'No se pudo enviar la reserva. Inténtalo de nuevo o escribe a hola@laminaria.studio.';
+      formNote.classList.add('error');
+    }
+  } catch (err) {
+    formNote.textContent = 'No se pudo enviar la reserva. Revisa tu conexión e inténtalo de nuevo.';
+    formNote.classList.add('error');
+  } finally {
+    submitBtn.disabled = false;
+  }
 });
 
 /* Scroll reveal for sections/cards */
